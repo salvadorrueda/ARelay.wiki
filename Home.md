@@ -2,6 +2,8 @@ ARelay
 
 ARelay is an Arduino Relay with some extras.
 
+![](https://lh5.googleusercontent.com/x1_LthzE1i-FfKHsCjceIMHZ4WX1lvhdGtTlUd2rGNcmLgECAhVQmWLV34D5GKpztZEA8kYt8KSWaac=w1301-h678)
+
 The relay can be turned ON/OFF by pressing the button.
 
 It can also be done by using the serial connection with an app like Bluetooth terminal. Using serial you can interact with ARelay and program an alarm to turn on or off the relay.
